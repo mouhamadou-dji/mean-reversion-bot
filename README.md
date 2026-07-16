@@ -1,5 +1,7 @@
 # mean-reversion-bot
 
+[Portfolio](https://mouhamadou-dji.github.io/reapfx-landing/) · [Rate card](https://mouhamadou-dji.github.io/reapfx-landing/#rates) · [Contact](https://mouhamadou-dji.github.io/reapfx-landing/#contact)
+
 Long-only spot bot for Coinbase Advanced Trade — trades Bollinger Band mean reversion on BTC-USD, ETH-USD, and SOL-USD (or any USD/USDC pair).
 
 **Design law: react · limit · exit.** No discretion, no manual overrides once running.
